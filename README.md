@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi there, I'm Selladurai Prageeth 👋
 
-<!--
-**prageeth-23/prageeth-23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a final-year **BSc (Hons) Computer Security** student at **NSBM Green University** (affiliated with the University of Plymouth, UK). With a strong passion for cybersecurity, I enjoy breaking down systems, uncovering vulnerabilities, and building practical solutions to keep applications and networks secure. I'm driven by curiosity and a hands-on mindset, always eager to learn new tools and techniques to defend against real-world threats. 🚀
 
-Here are some ideas to get you started:
+With hands-on academic and project experience in vulnerability assessment, web & API security, and digital forensics, I'm constantly exploring new tools and technologies in the security world. 🛡️ Whether it's hunting authorization flaws in REST APIs, analyzing forensic disk images, or automating security checks with Python — I’m all in! ✨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔍 What I Focus On
+- **Vulnerability Assessment & Network Security:** Nmap, OpenVAS (Greenbone), CVSS v3.1, VLANs, Firewalls, IDS/IPS (Snort 3), Splunk
+- **Web & API Security:** OWASP Top 10, BOLA/BFLA testing, Burp Suite, OWASP ZAP
+- **Digital Forensics:** Autopsy, Exterro FTK Imager, PhotoRec, SHA-256 integrity verification
+- **Development & Scripting:** Python, Node.js, PostgreSQL, Java, Flutter, React.js, Git
+
+### 🚀 Currently Working On
+- Building a Python-based automated framework to detect **BOLA & BFLA** authorization flaws in REST APIs (Final Year Project)
+- Preparing for **ISC2 Certified in Cybersecurity (CC)**
+- Exploring **LLM & AI security** alongside API security automation
+
+### 📫 Connect With Me
+- **LinkedIn:** [Selladurai Prageeth](https://www.linkedin.com/in/selladurai-prageeth1023)
