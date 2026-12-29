@@ -5,7 +5,8 @@ I'm a final-year **BSc (Hons) Computer Security** student at **NSBM Green Univer
 With hands-on academic and project experience in vulnerability assessment, web & API security, and digital forensics, I'm constantly exploring new tools and technologies in the security world. 🛡️ Whether it's hunting authorization flaws in REST APIs, analyzing forensic disk images, or automating security checks with Python — I’m all in! ✨
 
 ### 🔍 What I Focus On
-- **Vulnerability Assessment & Network Security:** Nmap, OpenVAS (Greenbone), CVSS v3.1, VLANs, Firewalls, IDS/IPS (Snort 3), Splunk
+- **Vulnerability Assessment & Network Security:** Nmap, OpenVAS (Greenbone), CVSS v3.1, VLANs, Firewalls, IDS/IPS (Snort 3), Splunk, Wireshark
+- **Ethical Hacking & Threat Intelligence:** OSINT (Whois, Nslookup, theHarvester, Shodan, Maltego), Cyber Kill Chain, MITRE ATT&CK, TTPs, IoCs, Threat Modelling
 - **Web & API Security:** OWASP Top 10, BOLA/BFLA testing, Burp Suite, OWASP ZAP
 - **Digital Forensics:** Autopsy, Exterro FTK Imager, PhotoRec, SHA-256 integrity verification
 - **Development & Scripting:** Python, Node.js, PostgreSQL, Java, Flutter, React.js, Git
